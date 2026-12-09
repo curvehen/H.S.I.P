@@ -3,14 +3,14 @@
   "run_mode": "official",
   "session": "intraday",
   "last_close": 22552.779296875,
-  "estimated_entry_price": 22560.704034424518,
+  "estimated_entry_price": 22561.03741249905,
   "gap_model_status": "FITTED",
-  "pred_close_return_blended": 0.001393627250426024,
-  "pred_close_price": 22584.20946467597,
-  "pred_high_price": 22677.36378125689,
-  "pred_low_price": 22330.674228263895,
+  "pred_close_return_blended": 0.001592694756582479,
+  "pred_close_price": 22588.698990207497,
+  "pred_high_price": 22679.895115004667,
+  "pred_low_price": 22336.091626076013,
   "pred_close_q10": -0.015243505921189004,
-  "pred_close_q90": 0.015032055805459918,
+  "pred_close_q90": 0.014823315177823383,
   "regime": "BEAR",
   "p_up": 0.5228425705112263,
   "signal_strength": {
@@ -18,23 +18,23 @@
     "margin_pct": 2.3
   },
   "confidence": 0.742219993915065,
-  "expected_move_pct": 3.9226189420652103e-05,
-  "worth_trading": false,
+  "expected_move_pct": 0.00037100536634807665,
+  "worth_trading": true,
   "threshold_used": {
     "MIN_EXPECTED_MOVE_PCT": 0.0002340651322682498,
     "MIN_CONFIDENCE": 0.5712758578682838,
     "source": "calibrated"
   },
   "raw_direction": "LONG",
-  "calibrated_signal": "\u89c0\u671b",
-  "risk_reward_ratio": 0.51,
+  "calibrated_signal": "LONG",
+  "risk_reward_ratio": 0.53,
   "position_size_pct": 0.0,
   "raw_kelly_fraction": 0.0,
   "fractional_kelly": 0.0,
   "confidence_scaled_kelly": 0.0,
   "regime_dampener": null,
   "position_capped": false,
-  "position_reason": "verdict=not worth trading",
+  "position_reason": "raw_kelly 0.0000 <= min_edge 0.0",
   "ensemble_weights_used": {
     "lgb": 0.33587290984569534,
     "rf": 0.3377161309940721,
@@ -42,9 +42,9 @@
   },
   "ensemble_weight_source": "static_fallback",
   "sub_model_preds": {
-    "lgb": -0.001491284925414885,
-    "rf": 0.0011782614213407922,
-    "ridge": 0.0004356180582288033
+    "lgb": -0.0008221148351361019,
+    "rf": 0.001495642208612736,
+    "ridge": 0.000435123160612724
   },
   "bottom_up_return": 0.0034252288419340817,
   "stock_predictions": [
@@ -62,7 +62,7 @@
         "label": "\u5f37",
         "margin_pct": 20.8
       },
-      "hit_rate": "77.4%",
+      "hit_rate": "77.1%",
       "weight": 0.1372881355932203
     },
     {
@@ -79,7 +79,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.6
       },
-      "hit_rate": "79.1%",
+      "hit_rate": "78.8%",
       "weight": 0.10508474576271185
     },
     {
@@ -96,7 +96,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.4
       },
-      "hit_rate": "60.0%",
+      "hit_rate": "59.3%",
       "weight": 0.0983050847457627
     },
     {
@@ -113,7 +113,7 @@
         "label": "\u4e2d",
         "margin_pct": 5.1
       },
-      "hit_rate": "71.7%",
+      "hit_rate": "71.9%",
       "weight": 0.09322033898305083
     },
     {
@@ -130,7 +130,7 @@
         "label": "\u4e2d",
         "margin_pct": 9.6
       },
-      "hit_rate": "73.9%",
+      "hit_rate": "73.6%",
       "weight": 0.08813559322033897
     },
     {
@@ -147,7 +147,7 @@
         "label": "\u5f31",
         "margin_pct": 4.8
       },
-      "hit_rate": "73.9%",
+      "hit_rate": "73.6%",
       "weight": 0.07627118644067796
     },
     {
@@ -164,7 +164,7 @@
         "label": "\u4e2d",
         "margin_pct": 12.6
       },
-      "hit_rate": "73.5%",
+      "hit_rate": "73.2%",
       "weight": 0.07457627118644067
     },
     {
@@ -181,7 +181,7 @@
         "label": "\u4e2d",
         "margin_pct": 8.6
       },
-      "hit_rate": "80.9%",
+      "hit_rate": "81.0%",
       "weight": 0.050847457627118633
     },
     {
@@ -198,7 +198,7 @@
         "label": "\u5f31",
         "margin_pct": 3.7
       },
-      "hit_rate": "73.0%",
+      "hit_rate": "72.7%",
       "weight": 0.04745762711864406
     },
     {
@@ -215,7 +215,7 @@
         "label": "\u5f31",
         "margin_pct": 0.1
       },
-      "hit_rate": "77.4%",
+      "hit_rate": "77.1%",
       "weight": 0.0423728813559322
     },
     {
@@ -232,7 +232,7 @@
         "label": "\u5f31",
         "margin_pct": 4.6
       },
-      "hit_rate": "66.1%",
+      "hit_rate": "65.8%",
       "weight": 0.033898305084745756
     },
     {
@@ -249,7 +249,7 @@
         "label": "\u5f37",
         "margin_pct": 16.8
       },
-      "hit_rate": "76.1%",
+      "hit_rate": "76.2%",
       "weight": 0.033898305084745756
     },
     {
@@ -266,7 +266,7 @@
         "label": "\u5f31",
         "margin_pct": 3.2
       },
-      "hit_rate": "73.5%",
+      "hit_rate": "73.2%",
       "weight": 0.032203389830508466
     },
     {
@@ -283,7 +283,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.2
       },
-      "hit_rate": "63.9%",
+      "hit_rate": "63.6%",
       "weight": 0.03050847457627118
     },
     {
@@ -300,7 +300,7 @@
         "label": "\u4e2d",
         "margin_pct": 13.0
       },
-      "hit_rate": "61.7%",
+      "hit_rate": "61.5%",
       "weight": 0.028813559322033895
     },
     {
@@ -317,7 +317,7 @@
         "label": "\u4e2d",
         "margin_pct": 8.9
       },
-      "hit_rate": "70.4%",
+      "hit_rate": "70.6%",
       "weight": 0.027118644067796606
     }
   ],
@@ -336,7 +336,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.0
       },
-      "hit_rate": "70.4%"
+      "hit_rate": "70.1%"
     },
     {
       "ticker": "0968.HK",
@@ -352,7 +352,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.3
       },
-      "hit_rate": "67.0%"
+      "hit_rate": "66.7%"
     }
   ],
   "llm_commentary": null,
