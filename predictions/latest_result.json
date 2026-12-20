@@ -3,7 +3,7 @@
   "run_mode": "official",
   "session": "pre_market",
   "last_close": 22006.640625,
-  "estimated_entry_price": 22054.18297481078,
+  "estimated_entry_price": 22054.074296498253,
   "gap_model_status": "FITTED",
   "pred_close_return_blended": 0.0026421585850465983,
   "pred_close_price": 22064.78565945538,
@@ -18,7 +18,7 @@
     "margin_pct": 14.6
   },
   "confidence": 0.7369999247405521,
-  "expected_move_pct": 0.002412873535947846,
+  "expected_move_pct": 0.0024128735359478454,
   "worth_trading": true,
   "threshold_used": {
     "MIN_EXPECTED_MOVE_PCT": 0.0002340651322682498,
@@ -44,7 +44,7 @@
   "sub_model_preds": {
     "lgb": 0.004280061264788996,
     "rf": 0.0025708051483206784,
-    "ridge": 0.0003281585173193751
+    "ridge": 0.00032815851731937467
   },
   "bottom_up_return": 0.002986086158694727,
   "stock_predictions": [
@@ -62,7 +62,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.9
       },
-      "hit_rate": "76.8%",
+      "hit_rate": "76.9%",
       "weight": 0.1372881355932203
     },
     {
@@ -79,7 +79,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.7
       },
-      "hit_rate": "77.6%",
+      "hit_rate": "77.3%",
       "weight": 0.10508474576271185
     },
     {
@@ -96,7 +96,7 @@
         "label": "\u4e2d",
         "margin_pct": 8.5
       },
-      "hit_rate": "59.1%",
+      "hit_rate": "58.8%",
       "weight": 0.0983050847457627
     },
     {
@@ -113,7 +113,7 @@
         "label": "\u4e2d",
         "margin_pct": 9.4
       },
-      "hit_rate": "71.3%",
+      "hit_rate": "71.4%",
       "weight": 0.09322033898305083
     },
     {
@@ -130,7 +130,7 @@
         "label": "\u4e2d",
         "margin_pct": 12.2
       },
-      "hit_rate": "74.3%",
+      "hit_rate": "73.9%",
       "weight": 0.08813559322033897
     },
     {
@@ -147,7 +147,7 @@
         "label": "\u5f31",
         "margin_pct": 0.4
       },
-      "hit_rate": "72.6%",
+      "hit_rate": "72.3%",
       "weight": 0.07627118644067796
     },
     {
@@ -164,7 +164,7 @@
         "label": "\u5f37",
         "margin_pct": 19.5
       },
-      "hit_rate": "72.2%",
+      "hit_rate": "72.3%",
       "weight": 0.07457627118644067
     },
     {
@@ -181,7 +181,7 @@
         "label": "\u5f31",
         "margin_pct": 1.8
       },
-      "hit_rate": "79.3%",
+      "hit_rate": "79.4%",
       "weight": 0.050847457627118633
     },
     {
@@ -198,7 +198,7 @@
         "label": "\u4e2d",
         "margin_pct": 9.4
       },
-      "hit_rate": "72.6%",
+      "hit_rate": "72.3%",
       "weight": 0.04745762711864406
     },
     {
@@ -215,7 +215,7 @@
         "label": "\u5f31",
         "margin_pct": 1.0
       },
-      "hit_rate": "75.9%",
+      "hit_rate": "75.6%",
       "weight": 0.0423728813559322
     },
     {
@@ -232,7 +232,7 @@
         "label": "\u5f37",
         "margin_pct": 15.1
       },
-      "hit_rate": "65.8%",
+      "hit_rate": "66.0%",
       "weight": 0.033898305084745756
     },
     {
@@ -249,7 +249,7 @@
         "label": "\u4e2d",
         "margin_pct": 5.3
       },
-      "hit_rate": "75.1%",
+      "hit_rate": "75.2%",
       "weight": 0.033898305084745756
     },
     {
@@ -266,7 +266,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.2
       },
-      "hit_rate": "72.2%",
+      "hit_rate": "72.3%",
       "weight": 0.032203389830508466
     },
     {
@@ -283,7 +283,7 @@
         "label": "\u4e2d",
         "margin_pct": 5.8
       },
-      "hit_rate": "63.7%",
+      "hit_rate": "63.9%",
       "weight": 0.03050847457627118
     },
     {
@@ -300,7 +300,7 @@
         "label": "\u5f37",
         "margin_pct": 20.7
       },
-      "hit_rate": "61.2%",
+      "hit_rate": "60.9%",
       "weight": 0.028813559322033895
     },
     {
@@ -317,7 +317,7 @@
         "label": "\u5f31",
         "margin_pct": 1.1
       },
-      "hit_rate": "69.2%",
+      "hit_rate": "68.9%",
       "weight": 0.027118644067796606
     }
   ],
@@ -336,7 +336,7 @@
         "label": "\u5f31",
         "margin_pct": 1.1
       },
-      "hit_rate": "69.6%"
+      "hit_rate": "69.3%"
     },
     {
       "ticker": "0968.HK",
@@ -352,7 +352,7 @@
         "label": "\u4e2d",
         "margin_pct": 5.8
       },
-      "hit_rate": "66.2%"
+      "hit_rate": "66.4%"
     }
   ],
   "llm_commentary": null,
