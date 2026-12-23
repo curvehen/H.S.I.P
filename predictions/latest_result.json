@@ -3,7 +3,7 @@
   "run_mode": "official",
   "session": "pre_market",
   "last_close": 22313.390625,
-  "estimated_entry_price": 22319.3909767852,
+  "estimated_entry_price": 22319.659040573013,
   "gap_model_status": "FITTED",
   "pred_close_return_blended": -0.0012135841569246323,
   "pred_close_price": 22286.31144765023,
@@ -27,11 +27,11 @@
   },
   "raw_direction": "SHORT",
   "calibrated_signal": "SHORT",
-  "risk_reward_ratio": 2.4,
-  "position_size_pct": 0.1173,
-  "raw_kelly_fraction": 0.3133,
-  "fractional_kelly": 0.1566,
-  "confidence_scaled_kelly": 0.1173,
+  "risk_reward_ratio": 2.41,
+  "position_size_pct": 0.1176,
+  "raw_kelly_fraction": 0.3141,
+  "fractional_kelly": 0.157,
+  "confidence_scaled_kelly": 0.1176,
   "regime_dampener": 1.0,
   "position_capped": false,
   "position_reason": "computed",
@@ -62,7 +62,7 @@
         "label": "\u5f31",
         "margin_pct": 3.1
       },
-      "hit_rate": "76.2%",
+      "hit_rate": "76.7%",
       "weight": 0.1372881355932203
     },
     {
@@ -181,7 +181,7 @@
         "label": "\u4e2d",
         "margin_pct": 11.3
       },
-      "hit_rate": "79.2%",
+      "hit_rate": "79.6%",
       "weight": 0.050847457627118633
     },
     {
@@ -249,7 +249,7 @@
         "label": "\u5f31",
         "margin_pct": 1.1
       },
-      "hit_rate": "74.6%",
+      "hit_rate": "75.0%",
       "weight": 0.033898305084745756
     },
     {
@@ -336,7 +336,7 @@
         "label": "\u5f31",
         "margin_pct": 5.0
       },
-      "hit_rate": "69.6%"
+      "hit_rate": "69.2%"
     },
     {
       "ticker": "0968.HK",
@@ -352,7 +352,7 @@
         "label": "\u4e2d",
         "margin_pct": 14.9
       },
-      "hit_rate": "66.7%"
+      "hit_rate": "66.2%"
     }
   ],
   "llm_commentary": null,
