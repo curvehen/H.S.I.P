@@ -1,6 +1,6 @@
 {
-  "evaluated_at": "2026-12-25T00:23:58.837222",
-  "rolling_accuracy": 0.8,
+  "evaluated_at": "2026-12-27T23:44:36.437482",
+  "rolling_accuracy": 0.6,
   "drift_detected": false,
   "retrain_needed": false,
   "reasons": []
