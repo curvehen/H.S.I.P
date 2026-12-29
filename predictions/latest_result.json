@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "run_mode": "official",
-  "session": "pre_market",
-  "last_close": 22697.41015625,
-  "estimated_entry_price": 22704.705880187725,
+  "session": "intraday",
+  "last_close": 22383.55078125,
+  "estimated_entry_price": 22391.969468749267,
   "gap_model_status": "FITTED",
-  "pred_close_return_blended": 0.0008524579307473373,
-  "pred_close_price": 22716.75874354512,
-  "pred_high_price": 22881.46969099541,
-  "pred_low_price": 22612.28931219759,
-  "pred_close_q10": -0.006511007462261572,
-  "pred_close_q90": 0.012492361303760625,
+  "pred_close_return_blended": -0.0005356056169275623,
+  "pred_close_price": 22371.56202572478,
+  "pred_high_price": 22512.24905567302,
+  "pred_low_price": 22202.957396882928,
+  "pred_close_q10": -0.0159443897620151,
+  "pred_close_q90": 0.012842895912040188,
   "regime": "BEAR",
-  "p_up": 0.6257665313556626,
+  "p_up": 0.5313642730429855,
   "signal_strength": {
-    "label": "\u4e2d",
-    "margin_pct": 12.6
+    "label": "\u5f31",
+    "margin_pct": 3.1
   },
-  "confidence": 0.7347258993645273,
-  "expected_move_pct": 0.001987239566216191,
+  "confidence": 0.7636762445352745,
+  "expected_move_pct": 0.0011108154957985032,
   "worth_trading": true,
   "threshold_used": {
     "MIN_EXPECTED_MOVE_PCT": 0.0002340651322682498,
     "MIN_CONFIDENCE": 0.5712758578682838,
     "source": "calibrated"
   },
-  "raw_direction": "LONG",
-  "calibrated_signal": "LONG",
-  "risk_reward_ratio": 1.91,
-  "position_size_pct": 0.1579,
-  "raw_kelly_fraction": 0.4298,
-  "fractional_kelly": 0.2149,
-  "confidence_scaled_kelly": 0.1579,
+  "raw_direction": "SHORT",
+  "calibrated_signal": "SHORT",
+  "risk_reward_ratio": 1.57,
+  "position_size_pct": 0.0497,
+  "raw_kelly_fraction": 0.1302,
+  "fractional_kelly": 0.0651,
+  "confidence_scaled_kelly": 0.0497,
   "regime_dampener": 1.0,
   "position_capped": false,
   "position_reason": "computed",
@@ -42,25 +42,25 @@
   },
   "ensemble_weight_source": "static_fallback",
   "sub_model_preds": {
-    "lgb": 0.0024381192402347053,
-    "rf": 0.0033473082137099697,
-    "ridge": 0.00011611553535605936
+    "lgb": -0.0025389684312243383,
+    "rf": -0.0010075862748789434,
+    "ridge": 0.00025193197498511125
   },
-  "bottom_up_return": -0.0008497145224559429,
+  "bottom_up_return": 0.0003272092013788491,
   "stock_predictions": [
     {
       "ticker": "0700.HK",
       "name": "\u9a30\u8a0a\u63a7\u80a1",
       "sector": "\u79d1\u6280",
-      "session": "pre_market",
-      "last_close": 358.79998779296875,
-      "pred_close_return": -0.010109552151268476,
-      "pred_high_return": 0.006093336606700108,
-      "pred_low_return": -0.018787744026490028,
-      "p_up": 0.39740973648275274,
+      "session": "intraday",
+      "last_close": 351.79998779296875,
+      "pred_close_return": -0.00604650502296596,
+      "pred_high_return": 0.014318428766804715,
+      "pred_low_return": -0.015492234152318885,
+      "p_up": 0.4065154372264835,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 10.3
+        "margin_pct": 9.3
       },
       "hit_rate": "76.0%",
       "weight": 0.1372881355932203
@@ -69,15 +69,15 @@
       "ticker": "9988.HK",
       "name": "\u963f\u91cc\u5df4\u5df4",
       "sector": "\u79d1\u6280",
-      "session": "pre_market",
-      "last_close": 83.6500015258789,
-      "pred_close_return": -0.001430417810216627,
-      "pred_high_return": 0.009967305744854557,
-      "pred_low_return": -0.01623535031177595,
-      "p_up": 0.7004342901807762,
+      "session": "intraday",
+      "last_close": 81.19999694824219,
+      "pred_close_return": -0.000305867429137309,
+      "pred_high_return": 0.008322132272943502,
+      "pred_low_return": -0.009939089109939587,
+      "p_up": 0.5919177418657912,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 20.0
+        "label": "\u4e2d",
+        "margin_pct": 9.2
       },
       "hit_rate": "76.9%",
       "weight": 0.10508474576271185
@@ -86,15 +86,15 @@
       "ticker": "0941.HK",
       "name": "\u4e2d\u570b\u79fb\u52d5",
       "sector": "\u96fb\u8a0a",
-      "session": "pre_market",
+      "session": "intraday",
       "last_close": 79.19999694824219,
-      "pred_close_return": 0.0016626397010612497,
-      "pred_high_return": 0.005853507514291952,
-      "pred_low_return": -0.004870902343076941,
-      "p_up": 0.47684915814873025,
+      "pred_close_return": 0.0011141128842437767,
+      "pred_high_return": 0.006416660012185876,
+      "pred_low_return": -0.005604030097108237,
+      "p_up": 0.5167853067356053,
       "signal_strength": {
         "label": "\u5f31",
-        "margin_pct": 2.3
+        "margin_pct": 1.7
       },
       "hit_rate": "58.7%",
       "weight": 0.0983050847457627
@@ -103,15 +103,15 @@
       "ticker": "1299.HK",
       "name": "\u53cb\u90a6\u4fdd\u96aa",
       "sector": "\u4fdd\u96aa",
-      "session": "pre_market",
-      "last_close": 73.0999984741211,
-      "pred_close_return": -0.0032381410249949683,
-      "pred_high_return": 0.008252082299277147,
-      "pred_low_return": -0.011690668957681156,
-      "p_up": 0.34241642267095007,
+      "session": "intraday",
+      "last_close": 72.9000015258789,
+      "pred_close_return": 0.006675787844486423,
+      "pred_high_return": 0.015911554315628147,
+      "pred_low_return": -0.004953973873804215,
+      "p_up": 0.5651297523407972,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 15.8
+        "label": "\u4e2d",
+        "margin_pct": 6.5
       },
       "hit_rate": "71.1%",
       "weight": 0.09322033898305083
@@ -120,15 +120,15 @@
       "ticker": "0388.HK",
       "name": "\u9999\u6e2f\u4ea4\u6613\u6240",
       "sector": "\u91d1\u878d",
-      "session": "pre_market",
-      "last_close": 358.3999938964844,
-      "pred_close_return": -0.0014104544336859433,
-      "pred_high_return": 0.008796610836838208,
-      "pred_low_return": -0.012405188436713952,
-      "p_up": 0.4523429786365504,
+      "session": "intraday",
+      "last_close": 355.0,
+      "pred_close_return": -0.003084171107797625,
+      "pred_high_return": 0.006365835455596151,
+      "pred_low_return": -0.013112489701434098,
+      "p_up": 0.4944835534791627,
       "signal_strength": {
         "label": "\u5f31",
-        "margin_pct": 4.8
+        "margin_pct": 0.6
       },
       "hit_rate": "73.1%",
       "weight": 0.08813559322033897
@@ -137,15 +137,15 @@
       "ticker": "3690.HK",
       "name": "\u7f8e\u5718",
       "sector": "\u79d1\u6280",
-      "session": "pre_market",
-      "last_close": 71.4000015258789,
-      "pred_close_return": 0.009402424394294158,
-      "pred_high_return": 0.02176547294332526,
-      "pred_low_return": -0.015551166076154265,
-      "p_up": 0.7566232120586662,
+      "session": "intraday",
+      "last_close": 69.80000305175781,
+      "pred_close_return": -0.00020967348853641205,
+      "pred_high_return": 0.019020077207258585,
+      "pred_low_return": -0.018039333778800806,
+      "p_up": 0.48158353443336704,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 25.7
+        "label": "\u5f31",
+        "margin_pct": 1.8
       },
       "hit_rate": "71.9%",
       "weight": 0.07627118644067796
@@ -154,15 +154,15 @@
       "ticker": "0005.HK",
       "name": "\u6ed9\u8c50\u63a7\u80a1",
       "sector": "\u91d1\u878d",
-      "session": "pre_market",
-      "last_close": 123.5,
-      "pred_close_return": 0.001768653260528075,
-      "pred_high_return": 0.008881525005890874,
-      "pred_low_return": -0.0069368596278663415,
-      "p_up": 0.729276496858423,
+      "session": "intraday",
+      "last_close": 123.0,
+      "pred_close_return": 0.0032675423505391103,
+      "pred_high_return": 0.010781456536748805,
+      "pred_low_return": -0.00568010612438497,
+      "p_up": 0.7862035178503456,
       "signal_strength": {
         "label": "\u5f37",
-        "margin_pct": 22.9
+        "margin_pct": 28.6
       },
       "hit_rate": "72.3%",
       "weight": 0.07457627118644067
@@ -171,15 +171,15 @@
       "ticker": "1810.HK",
       "name": "\u5c0f\u7c73\u96c6\u5718",
       "sector": "\u79d1\u6280",
-      "session": "pre_market",
-      "last_close": 25.219999313354492,
-      "pred_close_return": 0.002555643818532809,
-      "pred_high_return": 0.022687282821267078,
-      "pred_low_return": -0.016749182842656807,
-      "p_up": 0.4751911603389028,
+      "session": "intraday",
+      "last_close": 23.940000534057617,
+      "pred_close_return": 0.009162136412315187,
+      "pred_high_return": 0.018188759791746417,
+      "pred_low_return": -0.017363984967371314,
+      "p_up": 0.30760209091927815,
       "signal_strength": {
-        "label": "\u5f31",
-        "margin_pct": 2.5
+        "label": "\u5f37",
+        "margin_pct": 19.2
       },
       "hit_rate": "79.3%",
       "weight": 0.050847457627118633
@@ -188,15 +188,15 @@
       "ticker": "2318.HK",
       "name": "\u4e2d\u570b\u5e73\u5b89",
       "sector": "\u4fdd\u96aa",
-      "session": "pre_market",
-      "last_close": 51.25,
-      "pred_close_return": -0.0028480772026268277,
-      "pred_high_return": 0.008784968083176713,
-      "pred_low_return": -0.013635225350580723,
-      "p_up": 0.26552530860928103,
+      "session": "intraday",
+      "last_close": 51.5,
+      "pred_close_return": 0.000648260816984735,
+      "pred_high_return": 0.010770327947874974,
+      "pred_low_return": -0.010403000270248037,
+      "p_up": 0.38059249703473635,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 23.4
+        "label": "\u4e2d",
+        "margin_pct": 11.9
       },
       "hit_rate": "71.9%",
       "weight": 0.04745762711864406
@@ -205,15 +205,15 @@
       "ticker": "0016.HK",
       "name": "\u65b0\u9d3b\u57fa\u5730\u7522",
       "sector": "\u5730\u7522",
-      "session": "pre_market",
-      "last_close": 106.4000015258789,
-      "pred_close_return": 0.002493897411021367,
-      "pred_high_return": 0.013619982835484492,
-      "pred_low_return": -0.009173305941289043,
-      "p_up": 0.595195246413476,
+      "session": "intraday",
+      "last_close": 106.5999984741211,
+      "pred_close_return": -2.0556325132453347e-05,
+      "pred_high_return": 0.009985804275863637,
+      "pred_low_return": -0.011407258610659301,
+      "p_up": 0.4580981106411097,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 9.5
+        "label": "\u5f31",
+        "margin_pct": 4.2
       },
       "hit_rate": "76.0%",
       "weight": 0.0423728813559322
@@ -222,15 +222,15 @@
       "ticker": "0027.HK",
       "name": "\u9280\u6cb3\u5a1b\u6a02",
       "sector": "\u535a\u5f69",
-      "session": "pre_market",
-      "last_close": 30.940000534057617,
-      "pred_close_return": -0.0011742816814974955,
-      "pred_high_return": 0.011883833590335117,
-      "pred_low_return": -0.017212570763152853,
-      "p_up": 0.24911170570677307,
+      "session": "intraday",
+      "last_close": 30.760000228881836,
+      "pred_close_return": -0.0010486651563000012,
+      "pred_high_return": 0.013425402211357748,
+      "pred_low_return": -0.014234930144307054,
+      "p_up": 0.49913692260157505,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 25.1
+        "label": "\u5f31",
+        "margin_pct": 0.1
       },
       "hit_rate": "64.9%",
       "weight": 0.033898305084745756
@@ -239,15 +239,15 @@
       "ticker": "0883.HK",
       "name": "\u4e2d\u570b\u6d77\u6d0b\u77f3\u6cb9",
       "sector": "\u80fd\u6e90",
-      "session": "pre_market",
-      "last_close": 21.81999969482422,
-      "pred_close_return": 9.593461969262674e-05,
-      "pred_high_return": 0.010881631381632163,
-      "pred_low_return": -0.010073103422901407,
-      "p_up": 0.6766376894618281,
+      "session": "intraday",
+      "last_close": 22.079999923706055,
+      "pred_close_return": 0.0003104640831578792,
+      "pred_high_return": 0.010019152691700462,
+      "pred_low_return": -0.011144176212304438,
+      "p_up": 0.5597585204871257,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 17.7
+        "label": "\u4e2d",
+        "margin_pct": 6.0
       },
       "hit_rate": "75.2%",
       "weight": 0.033898305084745756
@@ -256,15 +256,15 @@
       "ticker": "1398.HK",
       "name": "\u5de5\u5546\u9280\u884c",
       "sector": "\u91d1\u878d",
-      "session": "pre_market",
-      "last_close": 7.980000019073486,
-      "pred_close_return": -0.00022734908271855912,
-      "pred_high_return": 0.009200264956620309,
-      "pred_low_return": -0.01218818029504956,
-      "p_up": 0.4190485273846778,
+      "session": "intraday",
+      "last_close": 7.949999809265137,
+      "pred_close_return": -0.001309073561560587,
+      "pred_high_return": 0.008365226177150038,
+      "pred_low_return": -0.014123802039170137,
+      "p_up": 0.48392843405091934,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 8.1
+        "label": "\u5f31",
+        "margin_pct": 1.6
       },
       "hit_rate": "71.5%",
       "weight": 0.032203389830508466
@@ -273,15 +273,15 @@
       "ticker": "3988.HK",
       "name": "\u4e2d\u570b\u9280\u884c",
       "sector": "\u91d1\u878d",
-      "session": "pre_market",
-      "last_close": 6.079999923706055,
-      "pred_close_return": -0.002462412436442804,
-      "pred_high_return": 0.007699094056170729,
-      "pred_low_return": -0.013273946150411857,
-      "p_up": 0.4387552188753077,
+      "session": "intraday",
+      "last_close": 6.054999828338623,
+      "pred_close_return": 0.001131811104952461,
+      "pred_high_return": 0.01217094645561529,
+      "pred_low_return": -0.0095021898753341,
+      "p_up": 0.5113789609482439,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 6.1
+        "label": "\u5f31",
+        "margin_pct": 1.1
       },
       "hit_rate": "63.2%",
       "weight": 0.03050847457627118
@@ -290,15 +290,15 @@
       "ticker": "0002.HK",
       "name": "\u4e2d\u96fb\u63a7\u80a1",
       "sector": "\u516c\u7528",
-      "session": "pre_market",
+      "session": "intraday",
       "last_close": 76.69999694824219,
-      "pred_close_return": 0.002366147618039572,
-      "pred_high_return": 0.006754454402184646,
-      "pred_low_return": -0.005217243522729676,
-      "p_up": 0.6364832041667545,
+      "pred_close_return": 0.0013804714729124565,
+      "pred_high_return": 0.004662783901193195,
+      "pred_low_return": -0.005834164807627365,
+      "p_up": 0.5740470792941736,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 13.6
+        "margin_pct": 7.4
       },
       "hit_rate": "60.7%",
       "weight": 0.028813559322033895
@@ -307,15 +307,15 @@
       "ticker": "0001.HK",
       "name": "\u9577\u548c",
       "sector": "\u7d9c\u5408\u4f01\u696d",
-      "session": "pre_market",
-      "last_close": 64.1500015258789,
-      "pred_close_return": 0.001938837705913664,
-      "pred_high_return": 0.01049870005902641,
-      "pred_low_return": -0.011312722243073538,
-      "p_up": 0.43729742179918707,
+      "session": "intraday",
+      "last_close": 63.75,
+      "pred_close_return": -4.17565124750433e-05,
+      "pred_high_return": 0.006863725564722641,
+      "pred_low_return": -0.009440984828449748,
+      "p_up": 0.44030705037681295,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 6.3
+        "margin_pct": 6.0
       },
       "hit_rate": "69.0%",
       "weight": 0.027118644067796606
@@ -326,15 +326,15 @@
       "ticker": "1211.HK",
       "name": "\u6bd4\u4e9e\u8fea\u80a1\u4efd",
       "sector": "\u6c7d\u8eca",
-      "session": "pre_market",
-      "last_close": 57.0,
-      "pred_close_return": 0.008208691750690505,
-      "pred_high_return": 0.017073610584912812,
-      "pred_low_return": -0.008272278020101225,
-      "p_up": 0.5589718077357219,
+      "session": "intraday",
+      "last_close": 55.0,
+      "pred_close_return": -3.108419800735787e-05,
+      "pred_high_return": 0.021500142411176138,
+      "pred_low_return": -0.020903922198144756,
+      "p_up": 0.5099469579662759,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 5.9
+        "label": "\u5f31",
+        "margin_pct": 1.0
       },
       "hit_rate": "69.4%"
     },
@@ -342,15 +342,15 @@
       "ticker": "0968.HK",
       "name": "\u4fe1\u7fa9\u5149\u80fd",
       "sector": "\u65b0\u80fd\u6e90",
-      "session": "pre_market",
-      "last_close": 1.7949999570846558,
-      "pred_close_return": 0.01118450611210912,
-      "pred_high_return": 0.023602857890237996,
-      "pred_low_return": -0.01881499377721386,
-      "p_up": 0.7814800514329309,
+      "session": "intraday",
+      "last_close": 1.7599999904632568,
+      "pred_close_return": 0.010278993281650838,
+      "pred_high_return": 0.022499169036434057,
+      "pred_low_return": -0.017661984084481632,
+      "p_up": 0.7000823567525466,
       "signal_strength": {
         "label": "\u5f37",
-        "margin_pct": 28.1
+        "margin_pct": 20.0
       },
       "hit_rate": "66.5%"
     }
