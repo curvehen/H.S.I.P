@@ -3,14 +3,14 @@
   "run_mode": "official",
   "session": "intraday",
   "last_close": 22383.55078125,
-  "estimated_entry_price": 22391.969468749267,
+  "estimated_entry_price": 22391.59699305811,
   "gap_model_status": "FITTED",
-  "pred_close_return_blended": -0.0005356056169275623,
-  "pred_close_price": 22371.56202572478,
+  "pred_close_return_blended": -0.0005600103631422934,
+  "pred_close_price": 22371.01576084858,
   "pred_high_price": 22512.24905567302,
-  "pred_low_price": 22202.957396882928,
-  "pred_close_q10": -0.0159443897620151,
-  "pred_close_q90": 0.012842895912040188,
+  "pred_low_price": 22189.414260315665,
+  "pred_close_q10": -0.015953347647883462,
+  "pred_close_q90": 0.013051636539676724,
   "regime": "BEAR",
   "p_up": 0.5313642730429855,
   "signal_strength": {
@@ -18,7 +18,7 @@
     "margin_pct": 3.1
   },
   "confidence": 0.7636762445352745,
-  "expected_move_pct": 0.0011108154957985032,
+  "expected_move_pct": 0.0011514900728230551,
   "worth_trading": true,
   "threshold_used": {
     "MIN_EXPECTED_MOVE_PCT": 0.0002340651322682498,
@@ -27,11 +27,11 @@
   },
   "raw_direction": "SHORT",
   "calibrated_signal": "SHORT",
-  "risk_reward_ratio": 1.57,
-  "position_size_pct": 0.0497,
-  "raw_kelly_fraction": 0.1302,
-  "fractional_kelly": 0.0651,
-  "confidence_scaled_kelly": 0.0497,
+  "risk_reward_ratio": 1.68,
+  "position_size_pct": 0.0582,
+  "raw_kelly_fraction": 0.1523,
+  "fractional_kelly": 0.0762,
+  "confidence_scaled_kelly": 0.0582,
   "regime_dampener": 1.0,
   "position_capped": false,
   "position_reason": "computed",
@@ -42,9 +42,9 @@
   },
   "ensemble_weight_source": "static_fallback",
   "sub_model_preds": {
-    "lgb": -0.0025389684312243383,
-    "rf": -0.0010075862748789434,
-    "ridge": 0.00025193197498511125
+    "lgb": -0.0026301895823528775,
+    "rf": -0.001039373444244418,
+    "ridge": 0.0002540739873109991
   },
   "bottom_up_return": 0.0003272092013788491,
   "stock_predictions": [
@@ -62,7 +62,7 @@
         "label": "\u4e2d",
         "margin_pct": 9.3
       },
-      "hit_rate": "76.0%",
+      "hit_rate": "76.2%",
       "weight": 0.1372881355932203
     },
     {
@@ -79,7 +79,7 @@
         "label": "\u4e2d",
         "margin_pct": 9.2
       },
-      "hit_rate": "76.9%",
+      "hit_rate": "76.6%",
       "weight": 0.10508474576271185
     },
     {
@@ -96,7 +96,7 @@
         "label": "\u5f31",
         "margin_pct": 1.7
       },
-      "hit_rate": "58.7%",
+      "hit_rate": "58.6%",
       "weight": 0.0983050847457627
     },
     {
@@ -113,7 +113,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.5
       },
-      "hit_rate": "71.1%",
+      "hit_rate": "71.3%",
       "weight": 0.09322033898305083
     },
     {
@@ -130,7 +130,7 @@
         "label": "\u5f31",
         "margin_pct": 0.6
       },
-      "hit_rate": "73.1%",
+      "hit_rate": "73.0%",
       "weight": 0.08813559322033897
     },
     {
@@ -147,7 +147,7 @@
         "label": "\u5f31",
         "margin_pct": 1.8
       },
-      "hit_rate": "71.9%",
+      "hit_rate": "71.3%",
       "weight": 0.07627118644067796
     },
     {
@@ -164,7 +164,7 @@
         "label": "\u5f37",
         "margin_pct": 28.6
       },
-      "hit_rate": "72.3%",
+      "hit_rate": "72.1%",
       "weight": 0.07457627118644067
     },
     {
@@ -181,7 +181,7 @@
         "label": "\u5f37",
         "margin_pct": 19.2
       },
-      "hit_rate": "79.3%",
+      "hit_rate": "79.1%",
       "weight": 0.050847457627118633
     },
     {
@@ -198,7 +198,7 @@
         "label": "\u4e2d",
         "margin_pct": 11.9
       },
-      "hit_rate": "71.9%",
+      "hit_rate": "71.7%",
       "weight": 0.04745762711864406
     },
     {
@@ -215,7 +215,7 @@
         "label": "\u5f31",
         "margin_pct": 4.2
       },
-      "hit_rate": "76.0%",
+      "hit_rate": "75.8%",
       "weight": 0.0423728813559322
     },
     {
@@ -232,7 +232,7 @@
         "label": "\u5f31",
         "margin_pct": 0.1
       },
-      "hit_rate": "64.9%",
+      "hit_rate": "64.8%",
       "weight": 0.033898305084745756
     },
     {
@@ -249,7 +249,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.0
       },
-      "hit_rate": "75.2%",
+      "hit_rate": "75.0%",
       "weight": 0.033898305084745756
     },
     {
@@ -266,7 +266,7 @@
         "label": "\u5f31",
         "margin_pct": 1.6
       },
-      "hit_rate": "71.5%",
+      "hit_rate": "71.3%",
       "weight": 0.032203389830508466
     },
     {
@@ -283,7 +283,7 @@
         "label": "\u5f31",
         "margin_pct": 1.1
       },
-      "hit_rate": "63.2%",
+      "hit_rate": "63.5%",
       "weight": 0.03050847457627118
     },
     {
@@ -317,7 +317,7 @@
         "label": "\u4e2d",
         "margin_pct": 6.0
       },
-      "hit_rate": "69.0%",
+      "hit_rate": "68.4%",
       "weight": 0.027118644067796606
     }
   ],
@@ -336,7 +336,7 @@
         "label": "\u5f31",
         "margin_pct": 1.0
       },
-      "hit_rate": "69.4%"
+      "hit_rate": "68.9%"
     },
     {
       "ticker": "0968.HK",
@@ -352,7 +352,7 @@
         "label": "\u5f37",
         "margin_pct": 20.0
       },
-      "hit_rate": "66.5%"
+      "hit_rate": "66.0%"
     }
   ],
   "llm_commentary": null,

@@ -1,12 +1,12 @@
 {
   "mode": "insample",
-  "generated_at": "2026-12-29T02:56:45.916362+00:00",
+  "generated_at": "2026-12-29T03:06:04.450200+00:00",
   "hsi_summary": {
     "label": "HSI",
     "n_days": 244,
     "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
     "directional_accuracy": 0.6967,
-    "rmse": 266.28,
+    "rmse": 266.23,
     "mean_abs_error_pct": 0.811,
     "pred_range_coverage_pct": 48.0,
     "rolling_5d_accuracy_latest": 0.6,
@@ -14,9 +14,9 @@
     "cost_adjusted": {
       "n_days": 244,
       "n_trades": 127,
-      "gross_cumulative_return_pct": 179.63,
+      "gross_cumulative_return_pct": 179.55,
       "net_cumulative_return_pct": 0.75,
-      "buy_hold_cumulative_return_pct": -14.15,
+      "buy_hold_cumulative_return_pct": -14.17,
       "total_cost_pct": 1.13,
       "net_sharpe_annualized": 1.464,
       "avg_position_size": 0.011
@@ -36,11 +36,11 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 100,
-        "gross_cumulative_return_pct": 1514.04,
+        "gross_cumulative_return_pct": 1514.95,
         "net_cumulative_return_pct": 7.08,
-        "buy_hold_cumulative_return_pct": -43.66,
+        "buy_hold_cumulative_return_pct": -43.69,
         "total_cost_pct": 4.66,
-        "net_sharpe_annualized": 3.951,
+        "net_sharpe_annualized": 3.952,
         "avg_position_size": 0.029
       }
     },
@@ -50,18 +50,18 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.7664,
       "rmse": 2.64,
-      "mean_abs_error_pct": 1.741,
+      "mean_abs_error_pct": 1.74,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.4,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 113,
-        "gross_cumulative_return_pct": 4740.77,
-        "net_cumulative_return_pct": -1.68,
-        "buy_hold_cumulative_return_pct": -44.9,
+        "gross_cumulative_return_pct": 4752.83,
+        "net_cumulative_return_pct": -1.67,
+        "buy_hold_cumulative_return_pct": -45.03,
         "total_cost_pct": 22.74,
-        "net_sharpe_annualized": -0.56,
+        "net_sharpe_annualized": -0.558,
         "avg_position_size": 0.039
       }
     },
@@ -141,9 +141,9 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 100,
-        "gross_cumulative_return_pct": 2169.03,
+        "gross_cumulative_return_pct": 2170.66,
         "net_cumulative_return_pct": -8.02,
-        "buy_hold_cumulative_return_pct": -33.13,
+        "buy_hold_cumulative_return_pct": -33.17,
         "total_cost_pct": 24.82,
         "net_sharpe_annualized": -2.841,
         "avg_position_size": 0.032
@@ -155,18 +155,18 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.7213,
       "rmse": 2.12,
-      "mean_abs_error_pct": 1.103,
+      "mean_abs_error_pct": 1.102,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.6,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 109,
-        "gross_cumulative_return_pct": 608.26,
+        "gross_cumulative_return_pct": 607.69,
         "net_cumulative_return_pct": -5.34,
-        "buy_hold_cumulative_return_pct": -0.0,
+        "buy_hold_cumulative_return_pct": -0.08,
         "total_cost_pct": 13.04,
-        "net_sharpe_annualized": -4.046,
+        "net_sharpe_annualized": -4.048,
         "avg_position_size": 0.025
       }
     },
@@ -176,18 +176,18 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.791,
       "rmse": 0.63,
-      "mean_abs_error_pct": 1.634,
+      "mean_abs_error_pct": 1.633,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.6,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 96,
-        "gross_cumulative_return_pct": 4219.25,
-        "net_cumulative_return_pct": -39.75,
-        "buy_hold_cumulative_return_pct": -40.17,
+        "gross_cumulative_return_pct": 4230.0,
+        "net_cumulative_return_pct": -39.74,
+        "buy_hold_cumulative_return_pct": -40.02,
         "total_cost_pct": 69.71,
-        "net_sharpe_annualized": -7.472,
+        "net_sharpe_annualized": -7.47,
         "avg_position_size": 0.034
       }
     },
@@ -204,9 +204,9 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 101,
-        "gross_cumulative_return_pct": 536.23,
+        "gross_cumulative_return_pct": 535.01,
         "net_cumulative_return_pct": -17.55,
-        "buy_hold_cumulative_return_pct": -21.78,
+        "buy_hold_cumulative_return_pct": -21.93,
         "total_cost_pct": 24.91,
         "net_sharpe_annualized": -9.859,
         "avg_position_size": 0.023
@@ -218,18 +218,18 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.7582,
       "rmse": 1.8,
-      "mean_abs_error_pct": 1.143,
+      "mean_abs_error_pct": 1.142,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.8,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 92,
-        "gross_cumulative_return_pct": 1177.9,
+        "gross_cumulative_return_pct": 1179.11,
         "net_cumulative_return_pct": -2.31,
-        "buy_hold_cumulative_return_pct": 11.49,
+        "buy_hold_cumulative_return_pct": 11.39,
         "total_cost_pct": 13.08,
-        "net_sharpe_annualized": -1.389,
+        "net_sharpe_annualized": -1.388,
         "avg_position_size": 0.028
       }
     },
@@ -246,11 +246,11 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 101,
-        "gross_cumulative_return_pct": 454.07,
+        "gross_cumulative_return_pct": 454.81,
         "net_cumulative_return_pct": -30.53,
-        "buy_hold_cumulative_return_pct": -18.37,
+        "buy_hold_cumulative_return_pct": -18.48,
         "total_cost_pct": 40.69,
-        "net_sharpe_annualized": -11.23,
+        "net_sharpe_annualized": -11.229,
         "avg_position_size": 0.022
       }
     },
@@ -267,11 +267,11 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 88,
-        "gross_cumulative_return_pct": 1495.06,
+        "gross_cumulative_return_pct": 1493.61,
         "net_cumulative_return_pct": -34.12,
-        "buy_hold_cumulative_return_pct": 0.82,
+        "buy_hold_cumulative_return_pct": 0.73,
         "total_cost_pct": 51.14,
-        "net_sharpe_annualized": -8.839,
+        "net_sharpe_annualized": -8.84,
         "avg_position_size": 0.027
       }
     },
@@ -288,9 +288,9 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 115,
-        "gross_cumulative_return_pct": 460.3,
+        "gross_cumulative_return_pct": 460.66,
         "net_cumulative_return_pct": -87.44,
-        "buy_hold_cumulative_return_pct": 25.87,
+        "buy_hold_cumulative_return_pct": 25.79,
         "total_cost_pct": 209.9,
         "net_sharpe_annualized": -14.121,
         "avg_position_size": 0.022
@@ -323,18 +323,18 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.6066,
       "rmse": 0.61,
-      "mean_abs_error_pct": 0.626,
+      "mean_abs_error_pct": 0.625,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.6,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 107,
-        "gross_cumulative_return_pct": 95.26,
+        "gross_cumulative_return_pct": 95.01,
         "net_cumulative_return_pct": -15.13,
-        "buy_hold_cumulative_return_pct": 11.16,
+        "buy_hold_cumulative_return_pct": 11.02,
         "total_cost_pct": 17.79,
-        "net_sharpe_annualized": -12.419,
+        "net_sharpe_annualized": -12.422,
         "avg_position_size": 0.02
       }
     },
@@ -372,9 +372,9 @@
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 111,
-        "gross_cumulative_return_pct": 1272.59,
+        "gross_cumulative_return_pct": 1271.32,
         "net_cumulative_return_pct": -10.86,
-        "buy_hold_cumulative_return_pct": -43.34,
+        "buy_hold_cumulative_return_pct": -43.29,
         "total_cost_pct": 20.11,
         "net_sharpe_annualized": -5.6,
         "avg_position_size": 0.025
@@ -387,16 +387,16 @@
       "date_range": "2026-01-02 00:00:00 to 2026-12-28 00:00:00",
       "directional_accuracy": 0.6598,
       "rmse": 0.06,
-      "mean_abs_error_pct": 1.835,
+      "mean_abs_error_pct": 1.833,
       "pred_range_coverage_pct": null,
       "rolling_5d_accuracy_latest": 0.4,
       "below_random_warning": false,
       "cost_adjusted": {
         "n_days": 244,
         "n_trades": 93,
-        "gross_cumulative_return_pct": 1577.93,
+        "gross_cumulative_return_pct": 1587.63,
         "net_cumulative_return_pct": -99.82,
-        "buy_hold_cumulative_return_pct": -43.46,
+        "buy_hold_cumulative_return_pct": -43.14,
         "total_cost_pct": 616.82,
         "net_sharpe_annualized": -10.039,
         "avg_position_size": 0.031
