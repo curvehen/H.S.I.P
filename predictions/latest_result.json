@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "run_mode": "official",
   "session": "pre_market",
   "last_close": 22606.060546875,
   "estimated_entry_price": 22617.67982925827,
   "gap_model_status": "FITTED",
-  "pred_close_return_blended": -0.0009168334308970509,
-  "pred_close_price": 22585.33455482474,
+  "pred_close_return_blended": -0.0008887183648152253,
+  "pred_close_price": 22585.970125710868,
   "pred_high_price": 22705.07756601471,
   "pred_low_price": 22406.776018121636,
   "pred_close_q10": -0.01613975935499922,
@@ -46,21 +46,21 @@
     "rf": -0.0013121793616275106,
     "ridge": 0.0003380387844727031
   },
-  "bottom_up_return": 4.5232720213020126e-05,
+  "bottom_up_return": 0.0001155203854175843,
   "stock_predictions": [
     {
       "ticker": "0700.HK",
       "name": "\u9a30\u8a0a\u63a7\u80a1",
       "sector": "\u79d1\u6280",
       "session": "pre_market",
-      "last_close": 352.79998779296875,
-      "pred_close_return": -0.0038679726670680604,
-      "pred_high_return": 0.018979223330626266,
-      "pred_low_return": -0.01275256046180686,
-      "p_up": 0.4840095688361266,
+      "last_close": 349.0,
+      "pred_close_return": -0.006038535850688867,
+      "pred_high_return": 0.00963463452479921,
+      "pred_low_return": -0.014481415989059263,
+      "p_up": 0.4861414139950962,
       "signal_strength": {
         "label": "\u5f31",
-        "margin_pct": 1.6
+        "margin_pct": 1.4
       },
       "hit_rate": "75.9%",
       "weight": 0.1372881355932203
@@ -70,14 +70,14 @@
       "name": "\u963f\u91cc\u5df4\u5df4",
       "sector": "\u79d1\u6280",
       "session": "pre_market",
-      "last_close": 81.5999984741211,
-      "pred_close_return": 0.0010710056809206002,
-      "pred_high_return": 0.009350702676404647,
-      "pred_low_return": -0.007281611846937813,
-      "p_up": 0.625354468638218,
+      "last_close": 81.05000305175781,
+      "pred_close_return": 0.005729395832088432,
+      "pred_high_return": 0.010681354011780064,
+      "pred_low_return": -0.010111147592138226,
+      "p_up": 0.5299246696370644,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 12.5
+        "label": "\u5f31",
+        "margin_pct": 3.0
       },
       "hit_rate": "76.7%",
       "weight": 0.10508474576271185
@@ -87,14 +87,14 @@
       "name": "\u4e2d\u570b\u79fb\u52d5",
       "sector": "\u96fb\u8a0a",
       "session": "pre_market",
-      "last_close": 80.5999984741211,
-      "pred_close_return": 0.0002212486649398494,
-      "pred_high_return": 0.007715444713401242,
-      "pred_low_return": -0.006122363764614342,
-      "p_up": 0.5157382738771604,
+      "last_close": 80.25,
+      "pred_close_return": 0.002636440041319684,
+      "pred_high_return": 0.006809050430953002,
+      "pred_low_return": -0.0041982753367030504,
+      "p_up": 0.5594772109318573,
       "signal_strength": {
-        "label": "\u5f31",
-        "margin_pct": 1.6
+        "label": "\u4e2d",
+        "margin_pct": 5.9
       },
       "hit_rate": "58.8%",
       "weight": 0.0983050847457627
@@ -104,16 +104,16 @@
       "name": "\u53cb\u90a6\u4fdd\u96aa",
       "sector": "\u4fdd\u96aa",
       "session": "pre_market",
-      "last_close": 73.75,
-      "pred_close_return": -0.002164570439431005,
-      "pred_high_return": 0.008585166316900057,
-      "pred_low_return": -0.009010230736210994,
-      "p_up": 0.2752007713661587,
+      "last_close": 73.5,
+      "pred_close_return": -0.002118340734292588,
+      "pred_high_return": 0.007751646197478976,
+      "pred_low_return": -0.011811176713335933,
+      "p_up": 0.26742488355557015,
       "signal_strength": {
         "label": "\u5f37",
-        "margin_pct": 22.5
+        "margin_pct": 23.3
       },
-      "hit_rate": "71.0%",
+      "hit_rate": "71.4%",
       "weight": 0.09322033898305083
     },
     {
@@ -121,16 +121,16 @@
       "name": "\u9999\u6e2f\u4ea4\u6613\u6240",
       "sector": "\u91d1\u878d",
       "session": "pre_market",
-      "last_close": 358.6000061035156,
-      "pred_close_return": -0.0012687648632183695,
-      "pred_high_return": 0.007714718547758904,
-      "pred_low_return": -0.011760463383798372,
-      "p_up": 0.4248032790525826,
+      "last_close": 359.6000061035156,
+      "pred_close_return": -0.0024321385012996896,
+      "pred_high_return": 0.006157249812464925,
+      "pred_low_return": -0.011862062049303162,
+      "p_up": 0.42150756400208417,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 7.5
+        "margin_pct": 7.8
       },
-      "hit_rate": "73.1%",
+      "hit_rate": "72.7%",
       "weight": 0.08813559322033897
     },
     {
@@ -138,16 +138,16 @@
       "name": "\u7f8e\u5718",
       "sector": "\u79d1\u6280",
       "session": "pre_market",
-      "last_close": 69.75,
-      "pred_close_return": 0.008884256372452052,
-      "pred_high_return": 0.023924052235889188,
-      "pred_low_return": -0.013762363015786252,
-      "p_up": 0.4435010864281831,
+      "last_close": 69.9000015258789,
+      "pred_close_return": 0.007396048116428285,
+      "pred_high_return": 0.020734352213453777,
+      "pred_low_return": -0.013345007936169984,
+      "p_up": 0.6612397440893995,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 5.6
+        "label": "\u5f37",
+        "margin_pct": 16.1
       },
-      "hit_rate": "71.4%",
+      "hit_rate": "71.8%",
       "weight": 0.07627118644067796
     },
     {
@@ -155,14 +155,14 @@
       "name": "\u6ed9\u8c50\u63a7\u80a1",
       "sector": "\u91d1\u878d",
       "session": "pre_market",
-      "last_close": 123.19999694824219,
-      "pred_close_return": 0.0005445807898780492,
-      "pred_high_return": 0.006730734637359948,
-      "pred_low_return": -0.010786556338153761,
-      "p_up": 0.6627872285446019,
+      "last_close": 122.19999694824219,
+      "pred_close_return": 0.002514703388083518,
+      "pred_high_return": 0.00865508459030099,
+      "pred_low_return": -0.0077926928491461895,
+      "p_up": 0.5862454142806539,
       "signal_strength": {
-        "label": "\u5f37",
-        "margin_pct": 16.3
+        "label": "\u4e2d",
+        "margin_pct": 8.6
       },
       "hit_rate": "71.8%",
       "weight": 0.07457627118644067
@@ -172,14 +172,14 @@
       "name": "\u5c0f\u7c73\u96c6\u5718",
       "sector": "\u79d1\u6280",
       "session": "pre_market",
-      "last_close": 24.1200008392334,
-      "pred_close_return": -0.007560126823207024,
-      "pred_high_return": 0.008102164149450966,
-      "pred_low_return": -0.01863698956791143,
-      "p_up": 0.4584045363875949,
+      "last_close": 24.459999084472656,
+      "pred_close_return": -0.0007903704716443328,
+      "pred_high_return": 0.022571731987202925,
+      "pred_low_return": -0.014838928471337288,
+      "p_up": 0.4307388483159787,
       "signal_strength": {
-        "label": "\u5f31",
-        "margin_pct": 4.2
+        "label": "\u4e2d",
+        "margin_pct": 6.9
       },
       "hit_rate": "78.8%",
       "weight": 0.050847457627118633
@@ -189,16 +189,16 @@
       "name": "\u4e2d\u570b\u5e73\u5b89",
       "sector": "\u4fdd\u96aa",
       "session": "pre_market",
-      "last_close": 52.599998474121094,
-      "pred_close_return": 0.00441923958783461,
-      "pred_high_return": 0.011788632896853612,
-      "pred_low_return": -0.008596940148185976,
-      "p_up": 0.482003745043358,
+      "last_close": 52.54999923706055,
+      "pred_close_return": -0.0028431890113294884,
+      "pred_high_return": 0.0080976796106463,
+      "pred_low_return": -0.014054873409914986,
+      "p_up": 0.2548952051714504,
       "signal_strength": {
-        "label": "\u5f31",
-        "margin_pct": 1.8
+        "label": "\u5f37",
+        "margin_pct": 24.5
       },
-      "hit_rate": "71.4%",
+      "hit_rate": "71.8%",
       "weight": 0.04745762711864406
     },
     {
@@ -206,16 +206,16 @@
       "name": "\u65b0\u9d3b\u57fa\u5730\u7522",
       "sector": "\u5730\u7522",
       "session": "pre_market",
-      "last_close": 107.5,
-      "pred_close_return": 0.002476188330691719,
-      "pred_high_return": 0.01206410751255066,
-      "pred_low_return": -0.0067391733316946485,
-      "p_up": 0.4825318839893476,
+      "last_close": 106.0,
+      "pred_close_return": -0.0020379225537056145,
+      "pred_high_return": 0.008039165393759897,
+      "pred_low_return": -0.010980009642742919,
+      "p_up": 0.4934418525042247,
       "signal_strength": {
         "label": "\u5f31",
-        "margin_pct": 1.7
+        "margin_pct": 0.7
       },
-      "hit_rate": "75.5%",
+      "hit_rate": "75.9%",
       "weight": 0.0423728813559322
     },
     {
@@ -224,15 +224,15 @@
       "sector": "\u535a\u5f69",
       "session": "pre_market",
       "last_close": 31.139999389648438,
-      "pred_close_return": 0.0034138450164210654,
-      "pred_high_return": 0.014298419400294382,
-      "pred_low_return": -0.01274458012424457,
-      "p_up": 0.5605925871500894,
+      "pred_close_return": 0.0006850505052537959,
+      "pred_high_return": 0.014326919862903747,
+      "pred_low_return": -0.01519076046383852,
+      "p_up": 0.39262198237195145,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 6.1
+        "margin_pct": 10.7
       },
-      "hit_rate": "64.5%",
+      "hit_rate": "64.9%",
       "weight": 0.033898305084745756
     },
     {
@@ -240,14 +240,14 @@
       "name": "\u4e2d\u570b\u6d77\u6d0b\u77f3\u6cb9",
       "sector": "\u80fd\u6e90",
       "session": "pre_market",
-      "last_close": 22.440000534057617,
-      "pred_close_return": 0.0016315542243188852,
-      "pred_high_return": 0.01299116049077466,
-      "pred_low_return": -0.012001215035310224,
-      "p_up": 0.519345255582444,
+      "last_close": 22.299999237060547,
+      "pred_close_return": -0.0013503795289220742,
+      "pred_high_return": 0.0097383176936726,
+      "pred_low_return": -0.008343313804269002,
+      "p_up": 0.5557874396130142,
       "signal_strength": {
-        "label": "\u5f31",
-        "margin_pct": 1.9
+        "label": "\u4e2d",
+        "margin_pct": 5.6
       },
       "hit_rate": "75.5%",
       "weight": 0.033898305084745756
@@ -257,16 +257,16 @@
       "name": "\u5de5\u5546\u9280\u884c",
       "sector": "\u91d1\u878d",
       "session": "pre_market",
-      "last_close": 8.119999885559082,
-      "pred_close_return": -0.0005846844650064545,
-      "pred_high_return": 0.00801880841428917,
-      "pred_low_return": -0.010023794681824972,
-      "p_up": 0.35467933312297406,
+      "last_close": 8.114999771118164,
+      "pred_close_return": -0.003509910080150134,
+      "pred_high_return": 0.007229061853964039,
+      "pred_low_return": -0.012644641334432116,
+      "p_up": 0.414972913736727,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 14.5
+        "margin_pct": 8.5
       },
-      "hit_rate": "71.4%",
+      "hit_rate": "71.0%",
       "weight": 0.032203389830508466
     },
     {
@@ -274,16 +274,16 @@
       "name": "\u4e2d\u570b\u9280\u884c",
       "sector": "\u91d1\u878d",
       "session": "pre_market",
-      "last_close": 6.170000076293945,
-      "pred_close_return": 4.733477448549823e-05,
-      "pred_high_return": 0.009128147182059983,
-      "pred_low_return": -0.008866582991411387,
-      "p_up": 0.3898859412393814,
+      "last_close": 6.119999885559082,
+      "pred_close_return": 0.004799323320536401,
+      "pred_high_return": 0.011827012086804102,
+      "pred_low_return": -0.006769044188823765,
+      "p_up": 0.625669352800693,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 11.0
+        "margin_pct": 12.6
       },
-      "hit_rate": "63.3%",
+      "hit_rate": "63.7%",
       "weight": 0.03050847457627118
     },
     {
@@ -291,14 +291,14 @@
       "name": "\u4e2d\u96fb\u63a7\u80a1",
       "sector": "\u516c\u7528",
       "session": "pre_market",
-      "last_close": 77.75,
-      "pred_close_return": 8.506614978932675e-05,
-      "pred_high_return": 0.005833219203418551,
-      "pred_low_return": -0.006793892508704894,
-      "p_up": 0.43622205030954747,
+      "last_close": 77.44999694824219,
+      "pred_close_return": 0.0014863778019118257,
+      "pred_high_return": 0.007294259236444023,
+      "pred_low_return": -0.003813791777223878,
+      "p_up": 0.553311871019418,
       "signal_strength": {
         "label": "\u4e2d",
-        "margin_pct": 6.4
+        "margin_pct": 5.3
       },
       "hit_rate": "60.8%",
       "weight": 0.028813559322033895
@@ -308,14 +308,14 @@
       "name": "\u9577\u548c",
       "sector": "\u7d9c\u5408\u4f01\u696d",
       "session": "pre_market",
-      "last_close": 64.8499984741211,
-      "pred_close_return": -0.001806523173849689,
-      "pred_high_return": 0.0059952896878724075,
-      "pred_low_return": -0.010937354124482471,
-      "p_up": 0.37377261052183386,
+      "last_close": 64.44999694824219,
+      "pred_close_return": -0.0017962315401165738,
+      "pred_high_return": 0.00649015367733112,
+      "pred_low_return": -0.01141307829685284,
+      "p_up": 0.4799665421754749,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 12.6
+        "label": "\u5f31",
+        "margin_pct": 2.0
       },
       "hit_rate": "68.6%",
       "weight": 0.027118644067796606
@@ -327,14 +327,14 @@
       "name": "\u6bd4\u4e9e\u8fea\u80a1\u4efd",
       "sector": "\u6c7d\u8eca",
       "session": "pre_market",
-      "last_close": 59.25,
-      "pred_close_return": -0.01303595174179721,
-      "pred_high_return": 0.024925323595525396,
-      "pred_low_return": -0.02050013900703122,
-      "p_up": 0.3531377746300433,
+      "last_close": 59.849998474121094,
+      "pred_close_return": 0.009624491396170566,
+      "pred_high_return": 0.02836341345648331,
+      "pred_low_return": -0.0132432469561733,
+      "p_up": 0.5101340765851059,
       "signal_strength": {
-        "label": "\u4e2d",
-        "margin_pct": 14.7
+        "label": "\u5f31",
+        "margin_pct": 1.0
       },
       "hit_rate": "69.0%"
     },
@@ -343,16 +343,16 @@
       "name": "\u4fe1\u7fa9\u5149\u80fd",
       "sector": "\u65b0\u80fd\u6e90",
       "session": "pre_market",
-      "last_close": 1.7200000286102295,
-      "pred_close_return": 0.008622223170242563,
-      "pred_high_return": 0.022673879926991315,
-      "pred_low_return": -0.012602334231391447,
-      "p_up": 0.6740690050516505,
+      "last_close": 1.7350000143051147,
+      "pred_close_return": 0.01096080574069448,
+      "pred_high_return": 0.01739796611992727,
+      "pred_low_return": -0.02026169207453299,
+      "p_up": 0.6985374288306947,
       "signal_strength": {
         "label": "\u5f37",
-        "margin_pct": 17.4
+        "margin_pct": 19.9
       },
-      "hit_rate": "65.7%"
+      "hit_rate": "66.1%"
     }
   ],
   "llm_commentary": null,
